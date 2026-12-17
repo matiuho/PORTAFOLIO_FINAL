@@ -358,10 +358,6 @@ h1, h2, p { margin-top: 0; }
   color: var(--ink);
   transition: transform .25s ease, box-shadow .25s ease;
 }
-.project-card[data-index="02"],
-.project-card[data-index="07"] { grid-column: span 3; }
-.project-card[data-index="03"],
-.project-card[data-index="05"] { grid-column: span 5; }
 .project-card::before { content: none; }
 .project-card:hover { padding: 0; transform: translateY(-4px); background: var(--paper); box-shadow: .45rem .45rem 0 var(--ink); }
 .project-visual {
@@ -377,9 +373,6 @@ h1, h2, p { margin-top: 0; }
   background: var(--pastel);
 }
 .project-visual img { display: block; width: 100%; height: 100%; padding: .55rem; object-fit: contain; }
-.project-card[data-index="03"] .project-visual,
-.project-card[data-index="05"] .project-visual { aspect-ratio: 1 / 1; }
-.project-card[data-index="07"] .project-visual { aspect-ratio: 3 / 2; }
 .project-card:hover .project-visual { background: var(--accent-light); }
 .project-visual-pending { align-content: space-between; justify-items: start; padding: 1.2rem; background-color: var(--acid); background-image: linear-gradient(135deg, #0a0a0a0d 25%, transparent 25%, transparent 50%, #0a0a0a0d 50%, #0a0a0a0d 75%, transparent 75%); background-size: 1.2rem 1.2rem; }
 .project-card:nth-child(4n + 2) .project-visual-pending { background-color: #d7edff; }
@@ -395,6 +388,10 @@ h1, h2, p { margin-top: 0; }
 .project-kind { margin: .7rem 0 1.2rem; color: #4f4a48; font-size: .82rem; line-height: 1.55; }
 .project-card-action { display: flex; justify-content: space-between; align-items: center; gap: .75rem; margin-top: auto; padding-top: .75rem; border-top: 1px solid var(--line); color: var(--ink); font-family: var(--mono); font-size: .58rem; font-weight: 700; letter-spacing: .04em; }
 .project-card-action span { color: var(--accent); font-size: 1rem; }
+
+@media (min-width: 961px) {
+  .project-card:last-child:nth-child(3n + 1) { grid-column: 5 / span 4; }
+}
 
 .about-section { padding-top: clamp(5rem, 10vw, 9rem); padding-bottom: clamp(5rem, 10vw, 9rem); background: var(--acid); }
 .about-heading { align-items: end; padding-bottom: 2rem; border-bottom: 2px solid var(--ink); }
