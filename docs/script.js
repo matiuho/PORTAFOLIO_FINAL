@@ -1,48 +1,38 @@
 const projects = {
-  "dos-realidades-e02": {
-    name: "Dos realidades",
-    course: "E02 · CURSO · DPPI 2026",
-    description: "Una misma cámara genera dos lecturas de una escena: el sistema A reconoce y grafica los gestos de las manos, mientras el sistema B detecta cambios de movimiento entre cuadros. El proyecto explora cómo dos sistemas pueden representar de forma distinta aquello que observan."
-  },
-  "escuchar-la-imagen": {
-    name: "Escuchar la imagen",
-    course: "E03 + T06 · CURSO",
-    description: "Experimento audiovisual interactivo que transforma la luz y los cambios de una imagen en zonas, notas y sonido. Permite explorar la experiencia desde una cámara, un video o una fotografía, ajustando sus capas y parámetros."
-  },
   "darwinii": {
     name: "Darwinii",
     course: "PROYECTO EXTERNO · MODA",
-    description: "Chaqueta confeccionada con paños de lana reciclados en tonos verdes y cafés. Presenta intervenciones textiles con frunces y relieves en mangas y espalda, inspiradas en las texturas orgánicas de la Rana de Darwin."
+    description: "Chaqueta confeccionada a partir de paños de lana reciclados en tonos verdes y cafés. La propuesta explora la reutilización textil mediante intervenciones de frunces, superposiciones y relieves orgánicos en mangas y espalda, inspirados en las texturas y formas de la Rana de Darwin."
   },
   "friccion": {
     name: "Fricción",
     course: "PROYECTO EXTERNO · MODA",
-    description: "Conjunto inspirado en el cruce entre la estética andina y la cultura urbana, explorando contrastes de materiales, pliegues y volúmenes mediante denim índigo y gabardina negra."
+    description: "Colección que explora el encuentro entre la estética andina y la cultura urbana, tomando como referentes la metalurgia y sus formas estructurales. La propuesta experimenta con la creación de volúmenes y siluetas mediante la combinación de denim teñido con índigo y gabardina negra, generando contrastes materiales que reinterpretan elementos de inspiración ancestral desde una mirada contemporánea."
   },
   "gold-saturacion": {
-    name: "Gold Saturción",
+    name: "Gold Saturación",
     course: "PROYECTO EXTERNO · MODA",
-    description: "Proyecto de moda documentado con un panel de colección y una captura de su presentación digital."
+    description: "Proyecto de experimentación textil enfocado en el tejido como recurso para la construcción de superficies. A través de la exploración de puntos, estructuras y combinaciones, se desarrollan muestras textiles que investigan las posibilidades de la técnica y sus aplicaciones visuales y materiales."
   },
   "iraca": {
     name: "Iraca",
     course: "PROYECTO EXTERNO · MODA",
-    description: "Conjunto de tres piezas que combina una estética streetwear contemporánea con formas orgánicas inspiradas en la palma de iraca. La propuesta explora el contraste entre franela negra y gabardina verde oliva, incorporando pliegues y estampados de creación propia que aportan textura, movimiento y continuidad visual. El diseño integra siluetas amplias y elementos funcionales desde una mirada experimental."
+    description: "Conjunto de tres piezas que combina una estética streetwear contemporánea con referencias a las formas orgánicas de la palma de iraca. El proyecto explora la intervención textil mediante la creación de timbres propios, utilizados para estampar las telas y desarrollar superficies textiles originales. La propuesta combina franela negra y gabardina verde oliva, integrando experimentación gráfica y material en el diseño de las prendas."
   },
   "p-v9": {
     name: "P-V9",
-    course: "PROYECTO EXTERNO · MODA",
-    description: "Proyecto de moda presentado mediante fotografías y una secuencia de láminas del proyecto."
+    course: "PROYECTO EXTERNO · DISEÑO INDUSTRIAL",
+    description: "Proyecto de diseño industrial que explora la generación de volumen a partir de una lámina sin sistemas de unión ni ensamblaje. Mediante un sistema de microperforaciones, se trabaja la transformación del material para generar pliegues y volumen, dando forma a un banco autoportante. La propuesta investiga las posibilidades estructurales y formales del material a través de un sistema constructivo experimental."
   },
   "styling-direccion-arte": {
     name: "Styling / dirección de arte / makeup",
     course: "SELECCIÓN DE TRABAJOS · MODA",
-    description: "Selección de imágenes de trabajos vinculados a styling, dirección de arte y makeup."
+    description: "Selección de trabajos realizados en sesiones fotográficas y proyectos audiovisuales, donde desarrollo propuestas de styling, dirección de arte y maquillaje. Una exploración de la imagen a través del vestuario, la estética y la construcción de identidades visuales."
   },
   "starstruck": {
     name: "Starstruck",
     course: "PROYECTO EXTERNO · MODA",
-    description: "Proyecto de moda acompañado por imágenes de su lookbook."
+    description: "Colección cápsula que reinterpreta la nostalgia de los años 2000 desde una mirada personal, combinando siluetas retro, denim teñido y colores vibrantes. Una propuesta que evoca el glamour y la rebeldía de la época, invitando a sentirse como una estrella a través del vestuario."
   }
 };
 
